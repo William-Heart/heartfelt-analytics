@@ -1,0 +1,16 @@
+# Search engines and AI search: welcome
+User-agent: *
+Allow: /
+
+# AI training: no
+User-agent: GPTBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
